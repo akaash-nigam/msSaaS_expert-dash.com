@@ -7,3 +7,5 @@ dist/
 .build/
 xcuserdata/
 DerivedData/
+
+dist/
