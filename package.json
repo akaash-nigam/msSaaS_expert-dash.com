@@ -1,0 +1,12 @@
+{
+  "name": "expert-dash",
+  "version": "0.1.0",
+  "description": "Expert Dash landing site — the practice dashboard for independent consultants.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/check.mjs"
+  }
+}
